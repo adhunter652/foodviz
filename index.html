@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FoodViz AI — Support</title>
+  <meta name="description" content="Support and information for FoodViz AI: scan a grocery barcode and get a single Health Score." />
+  <style>
+    :root {
+      --green: #1f8a4c;
+      --yellow: #d8a200;
+      --red: #c5402e;
+      --ink: #1b2024;
+      --muted: #5a6570;
+      --line: #e6e3da;
+      --bg: #f7f4ec;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 56px 0 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-weight: 700; letter-spacing: .2px;
+      background: var(--card); border: 1px solid var(--line);
+      padding: 8px 14px; border-radius: 999px; font-size: 14px;
+    }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--green); }
+    h1 { font-size: 34px; margin: 18px 0 6px; letter-spacing: -0.5px; }
+    .tagline { color: var(--muted); font-size: 18px; margin: 0; }
+    section { padding: 36px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 22px; margin: 0 0 14px; letter-spacing: -0.3px; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 20px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px 22px 8px;
+    }
+    a { color: var(--green); font-weight: 600; }
+    .contact a { font-size: 18px; }
+    .buckets { display: flex; gap: 10px; margin: 8px 0 16px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      background: var(--card); border: 1px solid var(--line);
+    }
+    .pill .dot.green { background: var(--green); }
+    .pill .dot.yellow { background: var(--yellow); }
+    .pill .dot.red { background: var(--red); }
+    footer { padding: 30px 0 60px; color: var(--muted); font-size: 14px; text-align: center; }
+    .small { font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge"><span class="dot"></span>FoodViz AI</span>
+      <h1>Scan groceries, get a score</h1>
+      <p class="tagline">Point your camera at a barcode and see how processed and additive-laden a product really is — before it goes in your cart.</p>
+    </header>
+
+    <section>
+      <h2>How it works</h2>
+      <ul>
+        <li>Point your camera at a product barcode.</li>
+        <li>FoodViz AI looks it up and computes a 0–100 <strong>Health Score</strong>.</li>
+        <li>See the score's color bucket at a glance:</li>
+      </ul>
+      <div class="buckets">
+        <span class="pill"><span class="dot green"></span>Green · 80–100</span>
+        <span class="pill"><span class="dot yellow"></span>Yellow · 50–79</span>
+        <span class="pill"><span class="dot red"></span>Red · 0–49</span>
+      </div>
+      <p>Below the score, you see the biggest reasons it landed where it did: flagged
+      ingredients with their severity, plus context like Nutri-Score or NOVA processing group.</p>
+    </section>
+
+    <section>
+      <h2>No barcode? No problem</h2>
+      <ul>
+        <li>Point the camera at the ingredient list to read it directly.</li>
+        <li>Take a photo of the packaging to identify the product.</li>
+        <li>Or just type the product name.</li>
+      </ul>
+      <p class="small">Product data comes from Open Food Facts and USDA FoodData Central.</p>
+    </section>
+
+    <section>
+      <h2>Subscription</h2>
+      <p>FoodViz AI offers a <strong>$0.99 / month auto-renewable subscription</strong> for full
+      access, plus a free demo so you can try it first.</p>
+      <ul>
+        <li>Payment is charged to your Apple ID at confirmation of purchase.</li>
+        <li>The subscription renews automatically unless cancelled at least 24 hours
+        before the end of the current period.</li>
+        <li>Manage or cancel anytime in <strong>Settings → Apple ID → Subscriptions</strong>
+        on your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 id="support">Support &amp; contact</h2>
+      <div class="card contact">
+        <p>Questions, bug reports, or feedback? Email us and we'll get back to you:</p>
+        <p><a href="mailto:ammon@hubhive.com">ammon@hubhive.com</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2 id="privacy">Privacy</h2>
+      <p>Your data stays yours. Scans are cached locally on your device so revisiting a
+      product is instant, and your customizations are stored on-device and can be exported
+      and imported as a portable file. FoodViz AI does not collect or sell personal data,
+      and never sees your payment details — all billing is handled by Apple.</p>
+    </section>
+
+    <footer>
+      <p>© FoodViz AI. Made by the FoodViz team.</p>
+    </footer>
+  </div>
+</body>
+</html>
